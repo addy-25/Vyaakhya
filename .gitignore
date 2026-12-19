@@ -1,0 +1,39 @@
+# Note: in .gitignore a comment must be on its own line.
+
+# ---- Python ----
+# The virtual environment: each person creates their own.
+.venv/
+# Bytecode Python compiles automatically.
+__pycache__/
+*.py[cod]
+# Created by "pip install -e .".
+*.egg-info/
+build/
+dist/
+
+# ---- Tool caches (rebuilt automatically) ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- Node / Next.js (web/ also has its own .gitignore) ----
+node_modules/
+.next/
+
+# ---- Secrets and local settings ----
+.env
+.env.*
+# An example env file with no real secrets is fine to share.
+!.env.example
+
+# ---- Local data the app will create ----
+*.db
+*.sqlite3
+data/
+
+# ---- Operating system and editor clutter ----
+.DS_Store
+.idea/
+*.log

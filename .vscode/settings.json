@@ -1,0 +1,10 @@
+{
+  // Use the project's own Python (the virtual environment) for this workspace.
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/bin/python",
+  // Our code lives in backend/src, so tell the editor to look there for "vyaakhya".
+  "python.analysis.extraPaths": ["${workspaceFolder}/backend/src"],
+  // Run pytest from the backend folder.
+  "python.testing.pytestEnabled": true,
+  "python.testing.cwd": "${workspaceFolder}/backend",
+  "python.testing.pytestArgs": ["tests"]
+}
